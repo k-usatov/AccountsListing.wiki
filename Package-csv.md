@@ -1,14 +1,14 @@
 # Package csv
 ## Class Summary
 ### Class 	        
-CsvReader 	       
+### CsvReader 	       
 This class opens and reads the CSV file line by line, and add these lines in the internal field
 
-EntityToUserConverter 	
+### EntityToUserConverter 	
 Entity to user converter
 
-User 	            
+### User 	            
 This class returns information to create an account
 
-UserStorage
+### UserStorage
 This class is responsible for keeping the list of users
